@@ -16,7 +16,7 @@ function App() {
 
       <section id="home" className="hero">
         <div className="hero-content">
-          <h1>Hi, I'm <span className="highlight">Your Name</span></h1>
+          <h1>Hi, I'm <span className="highlight">Steve Vicker</span></h1>
           <h2>Full Stack Developer</h2>
           <p>Building modern web applications with React and cutting-edge technologies</p>
           <div className="hero-buttons">
@@ -96,6 +96,18 @@ function App() {
               </div>
             </div>
             <div className="project-card">
+              <h3>My-Farm</h3>
+              <p>A smart record keeping system for farmers to manage agricultural data, track crops, livestock, and farm operations efficiently.</p>
+              <div className="project-tags">
+                <span>React</span>
+                <span>Database</span>
+                <span>Management</span>
+              </div>
+              <div className="project-links">
+                <a href="https://github.com/tech-vicker/my-farm" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </div>
+            <div className="project-card">
               <h3>Portfolio Website</h3>
               <p>A modern, responsive portfolio website showcasing projects and skills with clean design and smooth navigation.</p>
               <div className="project-tags">
@@ -104,7 +116,7 @@ function App() {
                 <span>CSS</span>
               </div>
               <div className="project-links">
-                <a href="#" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://github.com/tech-vicker/portfolio" target="_blank" rel="noopener noreferrer">GitHub</a>
               </div>
             </div>
           </div>
@@ -120,11 +132,11 @@ function App() {
               <a href="https://github.com/tech-vicker" target="_blank" rel="noopener noreferrer" className="contact-link">
                 <span>GitHub</span>
               </a>
-              <a href="mailto:your.email@example.com" className="contact-link">
+              <a href="mailto:vickersteve17@gmail.com" className="contact-link">
                 <span>Email</span>
               </a>
-              <a href="#" className="contact-link">
-                <span>LinkedIn</span>
+              <a href="https://instagram.com/tox_vick14" target="_blank" rel="noopener noreferrer" className="contact-link">
+                <span>Instagram</span>
               </a>
             </div>
           </div>
@@ -132,7 +144,7 @@ function App() {
       </section>
 
       <footer className="footer">
-        <p>&copy; 2026 Your Name. All rights reserved.</p>
+        <p>&copy; 2026 Steve Vicker. All rights reserved.</p>
       </footer>
     </div>
   )
