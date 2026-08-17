@@ -1,4 +1,4 @@
-# Portfolio Website
+# VICKER-PORTFOLIO
 
 ![React](https://img.shields.io/badge/React-18.3.1-61DAFB?style=flat-square&logo=react)
 ![Vite](https://img.shields.io/badge/Vite-8.2.1-646CFF?style=flat-square&logo=vite)
@@ -8,7 +8,7 @@ A modern, responsive portfolio website built with React and Vite. This portfolio
 
 ## Features
 
-- **Modern Design** - Clean, professional layout with gradient backgrounds
+- **Modern Design** - Clean, professional layout with dark theme
 - **Responsive** - Fully responsive design optimized for all devices
 - **Smooth Navigation** - Fixed navigation bar with smooth scrolling
 - **Project Showcase** - Featured projects with descriptions and tech tags
@@ -32,8 +32,8 @@ A modern, responsive portfolio website built with React and Vite. This portfolio
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/tech-vicker/portfolio.git
-   cd portfolio
+   git clone https://github.com/tech-vicker/VICKER-PORTFOLIO.git
+   cd VICKER-PORTFOLIO
    ```
 
 2. **Install dependencies**
@@ -62,12 +62,12 @@ The optimized files will be in the `dist/` directory.
 ### Personal Information
 
 Update the following in `src/App.jsx`:
-- Name in the hero section (replace "Your Name")
+- Name in the hero section
 - Job title
 - About section content
 - Skills and technologies
 - Project information
-- Contact links (email, LinkedIn, etc.)
+- Contact links (email, Instagram, etc.)
 
 ### Styling
 
@@ -100,7 +100,7 @@ Contributions are welcome! Please follow these steps:
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
 3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
+4. Push to the branch (`git push origin feature-amazing-feature`)
 5. Open a Pull Request
 
 ## License
@@ -109,7 +109,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## Author
 
-**tech-vicker** - [GitHub](https://github.com/tech-vicker)
+**Steve Vicker** - [GitHub](https://github.com/tech-vicker)
 
 ## Acknowledgments
 
